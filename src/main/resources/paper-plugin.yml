@@ -1,0 +1,5 @@
+name: InjectChatTest
+version: '${version}'
+main: net.nova.injectChatTest.InjectChatTest
+api-version: '1.21'
+load: STARTUP
